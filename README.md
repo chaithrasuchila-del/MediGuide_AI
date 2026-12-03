@@ -27,8 +27,5 @@ MediGuide AI is a healthcare assistance web application that provides general he
 4. Run `npm start`.
 5. Open `http://localhost:5000`.
 
-## Developer
-Chaithra S Uchila
-
 ## Disclaimer
 MediGuide AI provides general health information and does not replace professional medical advice.
